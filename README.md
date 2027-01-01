@@ -4,7 +4,7 @@
 
 No new hardware. CareRing receives signed Ring motion events, learns each elder's normal routine, explains meaningful changes in plain language, and escalates to people (family first, then a neighbor or community health worker) instead of sounding false alarms.
 
-**Live demo:** https://main.d2096di6el34ri.amplifyapp.com/
+**Demo (archived, simulated data; the AWS backend was shut down after judging):** https://jenniferagnessaldanha-alt.github.io/CareRing/
 **Built for:** Build, Ship, Shape: Amazon Developer Hackathon, Ring track.
 
 ![Dashboard](docs/dashboard.jpeg?v=4)
